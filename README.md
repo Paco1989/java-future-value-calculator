@@ -1,4 +1,4 @@
-# W5HandsOn10 — Future Value Calculator
+# Future Value Calculator
 
 ## Project Overview
 
