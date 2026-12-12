@@ -61,6 +61,68 @@ Manages console input, object creation, LinkedList storage, sorting, and formatt
 - Interface implementation through Comparable<FutureValue>.
 - Composition through a collection of FutureValue objects.
 
+## Command-Line Compilation and Execution
+
+This application can be compiled and executed independently of Eclipse using the Java Development Kit (JDK).
+
+### Clone Repository
+
+```bash
+git clone https://github.com/Paco1989/java-future-value-calculator.git
+cd java-future-value-calculator
+```
+
+### Compile
+
+```bash
+javac -d bin src/module-info.java src/futurevalue/*.java
+```
+
+### Execute
+
+```bash
+java --module-path bin -m FutureValue/futurevalue.FutureValueApp
+```
+
+## Independent Deployment Verification
+
+The repository was cloned into a separate testing directory to verify portability and reproducibility.
+
+| Verification | Result |
+|---|---|
+| Repository clone | SAT |
+| Source code integrity | SAT |
+| Compiled files excluded | SAT |
+| Independent compilation | SAT |
+| Command-line execution | SAT |
+| Calculation accuracy | SAT |
+| Ascending future value sorting | SAT |
+| Normal application termination | SAT |
+
+## Quality Assurance Summary
+
+- Development acceptance tests: 37/37 SAT
+- Independent deployment tests: 8/8 SAT
+- Total manual acceptance checks: 45/45 SAT
+- External dependencies: None
+
+Testing was conducted through incremental development and independent repository verification.
+
+## Technical Skills Demonstrated
+
+- Java programming
+- Object-oriented programming
+- Encapsulation and abstraction
+- Java Collections Framework
+- LinkedList and generics
+- Comparable interface
+- Object sorting
+- Java Platform Module System
+- Javadoc documentation
+- Manual software acceptance testing
+- Git and GitHub version control
+- Independent software deployment verification
+
 ## Execution Instructions
 
 1. Import the project into Eclipse.
